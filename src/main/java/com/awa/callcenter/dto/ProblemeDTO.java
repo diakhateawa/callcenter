@@ -1,0 +1,15 @@
+package com.awa.callcenter.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ProblemeDTO {
+    private Long id;
+    private String description;
+    private String statut;
+    private Long clientId;
+}
